@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F172A">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="[ USER PROFILE // REGISTRATION ]"
+            android:textColor="#38BDF8"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <EditText
+            android:id="@+id/inputNombre"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Nombre Completo"
+            android:textColor="#F8FAFC"
+            android:textColorHint="#64748B"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="12dp"
+            android:paddingStart="12dp"
+            android:inputType="textPersonName"/>
+
+        <EditText
+            android:id="@+id/inputEdad"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Edad"
+            android:textColor="#F8FAFC"
+            android:textColorHint="#64748B"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="12dp"
+            android:paddingStart="12dp"
+            android:inputType="number"/>
+
+        <EditText
+            android:id="@+id/inputCorreo"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Correo Electrónico"
+            android:textColor="#F8FAFC"
+            android:textColorHint="#64748B"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="12dp"
+            android:paddingStart="12dp"
+            android:inputType="textEmailAddress"/>
+
+        <EditText
+            android:id="@+id/inputTelefono"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Número de Teléfono"
+            android:textColor="#F8FAFC"
+            android:textColorHint="#64748B"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="16dp"
+            android:paddingStart="12dp"
+            android:inputType="phone"/>
+
+        <Button
+            android:id="@+id/btnCamara"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="CAPTURAR FOTOGRAFÍA"
+            android:backgroundTint="#475569"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="16dp"/>
+
+        <ImageView
+            android:id="@+id/imgPreview"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_gravity="center"
+            android:scaleType="centerCrop"
+            android:background="#1E293B"
+            android:layout_marginBottom="24dp"
+            android:contentDescription="Preview foto"/>
+
+        <Button
+            android:id="@+id/btnGuardar"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="GUARDAR PERFIL"
+            android:backgroundTint="#10B981"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+</ScrollView>
